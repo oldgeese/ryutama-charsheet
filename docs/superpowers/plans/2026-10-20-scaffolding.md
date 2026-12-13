@@ -1,5 +1,7 @@
 # スキャフォールディング Implementation Plan
 
+> **#2 の時点の記録。** 実装に合わせて更新しない。いまの仕様はコードと README を見る。
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** FoldKit（SPA）+ Firebase（Hosting / Firestore / Functions）の pnpm workspace を作り、Emulator 上で Web → Functions の Ping が動き、lint / typecheck / build / test / CI が通る状態にする。
